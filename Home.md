@@ -20,7 +20,7 @@ Reinforcement learning was going to be the main algorithm behind it. Our origina
 ### Problems with Initial:
 
 ### Final Solution:
-
+![](https://cdn.discordapp.com/attachments/209879125354217489/418673333261828097/unknown.png)
 ### Results:
 The robot worked exceptionally well as you can tell by the video below
 https://youtu.be/lUxzxe5--Vo
