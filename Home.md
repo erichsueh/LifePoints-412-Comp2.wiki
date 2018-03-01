@@ -25,27 +25,36 @@ It is the code below where we take only the images that are below a certain poin
 ![](https://cdn.discordapp.com/attachments/189921427716046848/418673594080559104/unknown.png)
 
 We split the next part into multiple cases.
+
 Case 1:
 Nothing is detected:
+
 In that case, we would go forward with a little bit of a turn in hopes that we were still on the course. 
+
 Case 2:
 Only right side detected:
 In this case we would turn left while moving forward at full speed in order to decrease the time per lap.
+
 Case 3:
 Only left side detected:
 Like the case above, we would go as fast as we could while turning right a little bit. 
+
 Case 4:
 If we detect Left and Right:
 We would go forward as quickly as we could.
+
 Case 5:
 Only Middle Detected:
 We would go forward assuming that it can only see both sides of the lane
+
 Case 6:
 Left and Middle Detected:
 This case we would decrease our speed while maximizing our turn to the right.
+
 Case 7:
 Right and Middle Detected:
 This case we would decrease our speed while maximizing our turn to the left.
+
 Case 8:
 If all 3 are detected:
 Assume that the line is right in front of us, so we turn super hard while trying to maintain a respectable speed. 
