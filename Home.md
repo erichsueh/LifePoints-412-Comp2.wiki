@@ -20,9 +20,14 @@ Reinforcement learning was going to be the main algorithm behind it. Our origina
 ### Problems with Initial:
 
 ### Final Solution:
+Our solution is split into a two sections. The first section is considered the image segmentation phase.
+It is the code below where we take only the images that are below a certain point and only if they're white enough. Then we segment that three times for our three different midpoints. On for the right, one for the left and one for the middle.
+We split the next part into multiple cases.
+
 ![](https://cdn.discordapp.com/attachments/189921427716046848/418673594080559104/unknown.png)
 ### Results:
 The robot worked exceptionally well as you can tell by the video below
+On average, the robot ran around the course at about 15-20's per lap.
 https://youtu.be/lUxzxe5--Vo
 
 
