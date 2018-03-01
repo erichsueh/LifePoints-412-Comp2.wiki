@@ -1,12 +1,12 @@
-Welcome to the LifePoints-412-Comp2 wiki!
-# Objective:
+# Welcome to the LifePoints-412-Comp2 wiki!
+## Objective:
 
-# Background:
+## Background:
 
-# Initial Ideas:
+## Initial Ideas:
 
-# Problems with Initial:
+## Problems with Initial:
 
-#Final Solution:
+## Final Solution:
 
-#Results:
+## Results:
