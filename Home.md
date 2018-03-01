@@ -1,17 +1,19 @@
-# Welcome to the LifePoints-412-Comp2 wiki!
+## RaceBot Lab Report
 
-## Objective:
+### Objective:
 
-## Background:
+To program a robot to follow a a track going counter-clockwise, while staying within two lines to denote the track.
 
-## Initial Ideas:
+### Background:
+
+### Initial Ideas:
 Reinforcement learning was going to be the main algorithm behind it. Our original plan included the use of 
 
-## Problems with Initial:
+### Problems with Initial:
 
-## Final Solution:
+### Final Solution:
 
-## Results:
+### Results:
 The robot worked exceptionally well
 https://youtu.be/lUxzxe5--Vo
 
