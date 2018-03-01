@@ -28,7 +28,6 @@ We split the next part into multiple cases.
 
 Case 1:
 Nothing is detected:
-
 In that case, we would go forward with a little bit of a turn in hopes that we were still on the course. 
 
 Case 2:
