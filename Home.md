@@ -3,6 +3,7 @@
 ### Objective:
 
 To program a robot to follow a a track going counter-clockwise, while staying within two lines to denote the track.
+https://github.com/erichsueh/LifePoints-412-Comp2/blob/master/P1000211.JPG?raw=true
 
 ### Background:
 
