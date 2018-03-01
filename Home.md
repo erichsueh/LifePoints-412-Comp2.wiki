@@ -12,6 +12,7 @@ We're given a robot part of the TurtleBot 2 Family, specifically the TurtleBot2
 We're also given a Asus Xtion Pro sensor which can both record RGB images and a depth image. It also has about a view of 58 degrees horizontal and a 45 degree vertical view.
 
 However, we shrunk the base down until it's only one layer, for both the camera and the laptop to sit on top of. That unfortunately created some unforeseen problems. When the robot decelerated fast, the laptop would bump into the camera and reduce the field of view that the robot had. After this problem is repeated too many time, the robot would only be able to see the ground and nothing else, causing it to crash into walls and other things as it has "no vision". This problem was fixed by moving the camera to the bottom of our robot and thereby causing a very small and stable robot. 
+
 ### Initial Ideas:
 Reinforcement learning was going to be the main algorithm behind it. Our original plan included the use of 
 
