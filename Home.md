@@ -5,6 +5,7 @@
 ## Background:
 
 ## Initial Ideas:
+Reinforcement learning was going to be the main algorithm behind it. Our original plan included the use of 
 
 ## Problems with Initial:
 
